@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"4634v_dOIq7O9fzHi46Ar7o0pH7DCiSY4y1zGlqI-5A\"",
+  "etag": "W/\"CWqfugOKc3IjXursD_aaqALTxabaBrL_YSbn8PhlHLg\"",
   "rows": [
     {
       "name": "nearform/skills-private",
@@ -8,7 +8,16 @@
         "source": "claudeai"
       },
       "id": "marketplace_01Qe3B9ptKfFNDRDjE2SYNh9",
-      "updated_at": "2026-11-02T09:39:54.351494Z"
+      "updated_at": "2026-11-30T16:30:13.478503Z"
+    },
+    {
+      "name": "Organization library",
+      "scope": "org",
+      "source": {
+        "source": "claudeai"
+      },
+      "id": "marketplace_016xUvpzuxz3EN5penS4iq8c",
+      "updated_at": "2026-11-24T09:21:59.420177Z"
     },
     {
       "name": "anthropic-plugin-directory",
@@ -18,7 +27,7 @@
         "source": "claudeai"
       },
       "id": "marketplace_01VNB7JgJyYTuJiDfXSABKm3",
-      "updated_at": "2026-11-10T13:17:56.304856Z"
+      "updated_at": "2026-12-07T08:54:45.4547Z"
     }
   ],
   "parserVersion": 1002
